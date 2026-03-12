@@ -1,0 +1,22 @@
+.gallery{
+    text-align: center;
+}
+
+.cards{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card{
+    background-color: #2a2f2a;
+    padding: 60px;
+    width: 400px;
+    border-radius: 10px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.card:hover{
+    transform: scale(1.05);
+}

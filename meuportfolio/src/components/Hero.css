@@ -1,0 +1,15 @@
+.hero{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero img{
+    width: 200px;
+    border-radius: 100%;
+    border: 4px solid #4b5320;
+}
+
+.hero div{
+    max-width: 500px;
+}
